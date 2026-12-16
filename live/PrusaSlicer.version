@@ -1,11 +1,11 @@
 2.9.8
-alpha=3.0.0-beta1
-beta=2.9.6-beta1
+alpha=3.0.0-alpha15
+beta=3.0.0-beta1
 
 [common]
 release = 2.9.8
-alpha = 3.0.0-beta1
-beta = 2.9.6-beta1
+alpha = 3.0.0-alpha15
+beta = 3.0.0-beta1
 rc = 2.9.6-rc1
 
 [release:win64]
